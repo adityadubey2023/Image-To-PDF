@@ -1,0 +1,5 @@
+# Image to PDF Converter Dependencies
+# Install with: pip install -r requirements.txt
+
+Pillow>=9.0.0
+
